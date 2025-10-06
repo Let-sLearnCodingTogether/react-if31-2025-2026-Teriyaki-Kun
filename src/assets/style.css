@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.bg-image{
+    background-image: url("../images/Tundra_Esports_2020_full_lightmode.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
